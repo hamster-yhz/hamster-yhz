@@ -20,9 +20,9 @@ I'm a Java Backend Developer passionate about building scalable and efficient ap
 ```txt
 From: 11 November 2026 - To: 08 December 2026
 
-Total Time: 4 hrs 6 mins
+Total Time: 4 hrs 4 mins
 
-Codex   4 hrs 6 mins          █████████████████████████   100.00 %
+Codex   4 hrs 4 mins          █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
